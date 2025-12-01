@@ -55,7 +55,6 @@ Runs directly in any browser — no backend or dependencies required.
 
 📸 Screenshots
 
-(Add your screenshots below)
 <img width="1366" height="622" alt="2025-12-01 (1)" src="https://github.com/user-attachments/assets/f0b97a14-2858-41ff-a150-9b9bcfded0c5" />
 <img width="1366" height="637" alt="2025-12-01 (3)" src="https://github.com/user-attachments/assets/65d15337-5c0e-4c36-9367-8bcc226ccabd" />
 <img width="1366" height="633" alt="2025-12-01 (2)" src="https://github.com/user-attachments/assets/f11f8e34-b253-4497-a21a-13abaf072e55" />
