@@ -1,0 +1,70 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+h1 {
+    background-color: #081b31;
+    color: #fff;
+    height: 5rem;
+    line-height: 5rem; 
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5rem;
+    gap: 3rem;
+}
+
+.choice {
+    height: 165px;
+    width: 165px; 
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover { 
+    cursor: pointer;
+    background-color: #080808;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;  /*parent is root so 1rem = 16px   ,2rem = 32px*/
+    margin-top: 3rem;
+    gap: 5rem;
+}
+
+#user-score, #comp-score {
+    font-size: 3rem;   /*now 1rem = 32px within its children. So 3rem = 96px instead of 48px — that’s why your score text shrinks when you remove it.*/
+}
+
+
+.msg-container {
+    margin-top: 5rem;
+}
+#msg {
+    background-color: #080808;
+    color: #fff;
+    height: 5rem;
+    font-size:2rem;
+    line-height: 5rem;
+    margin-top: 5rem;
+    display: inline;
+    padding: 1rem;
+    border-radius: 1rem;
+}
